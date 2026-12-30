@@ -1,5 +1,5 @@
 # retail-lakehouse
-Databricks project that turn messy source files into clean, governed tables:
+Databricks project that turn messy source files ( 4 CSV files attached: loyalty_members.csv, product catalog.csv, store_locations.csv, and store_receipts.csv) into clean, governed tables:
 1. Generate or download realistic retail tables: store receipts, product catalog, store locations, and loyalty member sign-ups (mimicking a points program like More Rewards).
 2. Load the raw CSV or JSON files into a Bronze layer as Delta Lake tables, preserving original columns so you can inspect bad records and handle schema changes.
 3. Clean duplicates, standardize dates and prices, and apply data-quality expectations (such as flagging or dropping null member IDs) to create a Silver layer.
